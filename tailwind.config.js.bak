@@ -1,0 +1,29 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        extend: {
+            colors: {
+                primary: {
+                    DEFAULT: '#0f172a', // Slate 900
+                    light: '#1e293b',   // Slate 800
+                },
+                secondary: {
+                    DEFAULT: '#f59e0b', // Amber 500
+                    hover: '#d97706',   // Amber 600
+                },
+                background: {
+                    DEFAULT: '#ffffff',
+                    alt: '#f8fafc',     // Slate 50
+                }
+            },
+            fontFamily: {
+                sans: ['Inter', 'system-ui', 'sans-serif'],
+            }
+        },
+    },
+    plugins: [],
+}
