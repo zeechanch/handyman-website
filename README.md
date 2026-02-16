@@ -76,7 +76,7 @@ src/
 ├── pages/          # Application pages (Home, Services, Contact, etc.)
 ├── styles/         # Global styles
 ├── App.jsx         # Main application component
-└── main.jsx        # Entry point
+└── main.jsx        # Entry points
 ```
 
 ## License
